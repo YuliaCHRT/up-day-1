@@ -5,9 +5,6 @@
     <title>Таблица умножения</title>
 </head>
 <body>
-
-<h1>Таблица умножения</h1>
-
 <form method="get">
     <label>Выберите число:
         <select name="n">
@@ -26,7 +23,7 @@
     echo "<table border='1' cellpadding='8' cellspacing='0'>";
     for ($i = 1; $i <= 10; $i++) {
         $res = $n * $i;
-        $style = ($res % 2 == 0) ? : '';
+        $style = ($res % 2 == 0) ? ' style="background:#ffe9d2"' : '';
         echo "<tr$style><td>$n × $i</td><td>$res</td></tr>";
     }
     echo "</table>";
