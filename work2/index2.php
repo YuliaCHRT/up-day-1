@@ -22,10 +22,10 @@ $cheapest = min($prices);
 $avg = round($total / count($prices));
 
 echo "Всего товаров: " . count($names) . "<br>";
-echo "Общая сумма: " . formatPrice($total) . "<br>";
+echo "Общая сумма: " . formatPrice($total). "<br>";
 echo "Самый дорогой товар: " . formatPrice($mostExpensive) . "<br>";
 echo "Самый дешёвый товар: " . formatPrice($cheapest) . "<br>";
-echo "Средняя цена: " . formatPrice($avg) . "<br><br>";
+echo "Средняя цена: " . formatPrice($avg) . "<br>";
 
 sort($names);
 echo "Список товаров (по алфавиту): " . implode(", ", $names);
